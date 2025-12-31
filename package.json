@@ -1,0 +1,133 @@
+{
+
+  "name": "knut-xmd",
+
+  "version": "3.0.0",
+
+  "description": "Bot WhatsApp multi-fonctions stable (Baileys 6.7.19, KNUT)",
+
+  "main": "index.js",
+
+  "type": "module",
+
+  "scripts": {
+
+    "start": "node --trace-warnings index.js",
+
+    "dev": "nodemon index.js",
+
+    "install-deps": "npm install --legacy-peer-deps && npm audit fix",
+
+    "update": "npm update",
+
+    "install-translate": "npm install @vitalets/google-translate-api"
+
+  },
+
+  "dependencies": {
+
+    "@whiskeysockets/baileys": "^6.7.19",
+
+    "@vitalets/google-translate-api": "^9.2.0",
+
+    "axios": "^1.7.5",
+
+    "chalk": "^5.3.0",
+
+    "cheerio": "^1.0.0-rc.12",
+
+    "dotenv": "^16.4.5",
+
+    "form-data": "^4.0.0",
+
+    "google-it": "^1.6.0",
+
+    "image-to-base64": "^2.2.0",
+
+    "jsdom": "^24.0.0",
+
+    "mime-types": "^2.1.35",
+
+    "moment-timezone": "^0.5.45",
+
+    "node-fetch": "^3.3.2",
+
+    "pino": "^9.5.0",
+
+    "pino-pretty": "^11.2.2",
+
+    "qrcode-terminal": "^0.12.0",
+
+    "wa-sticker-formatter": "^4.4.4",
+
+    "node-webpmux": "^3.2.1",
+
+    "sharp": "^0.33.2",
+
+    "fluent-ffmpeg": "^2.1.2",
+
+    "ffmpeg": "^0.0.4",
+
+    "node-gtts": "^2.0.2",
+
+    "pdfkit": "^0.14.0",
+
+    "qrcode": "^1.5.3",
+
+    "string-similarity": "^4.0.4",
+
+    "weather-js": "^2.0.0",
+
+    "wallpaper": "^6.1.1",
+
+    "ytdl-core": "^4.11.5",
+
+    "yt-search": "^2.10.4",
+
+    "music-metadata": "^7.14.0",
+
+    "jimp": "^1.6.0",
+
+    "os": "^0.1.2",
+
+    "util": "^0.12.5",
+
+    "buffer": "^6.0.3",
+
+    "ruhend-scraper": "^9.0.8"
+
+  },
+
+  "devDependencies": {
+
+    "nodemon": "^3.1.0"
+
+  },
+
+  "engines": {
+
+    "node": ">=21.0.0"
+
+  },
+
+  "keywords": [
+
+    "whatsapp",
+
+    "bot",
+
+    "baileys",
+
+    "multifunction",
+
+    "knut",
+
+    "whatsapp-bot"
+
+  ],
+
+  "author": "Knut XMD",
+
+  "license": "MIT"
+
+}
